@@ -11,12 +11,9 @@ if (!defined('TYPO3')) {
     die('Access denied.');
 }
 
-use TYPO3\CMS\Core\Information\Typo3Version;
-use TYPO3\CMS\Core\Utility\GeneralUtility;
+use TYPO3\CMS\Core\Utility\ExtensionManagementUtility;
 
-// $ll = 'LLL:EXT:blog/Resources/Private/Language/locallang_db.xlf:';
-
-if (\TYPO3\CMS\Core\Utility\ExtensionManagementUtility::isLoaded('blog')) {
+if (ExtensionManagementUtility::isLoaded('blog')) {
     // Register fields
     $GLOBALS['TCA']['pages']['columns'] = array_replace_recursive(
         $GLOBALS['TCA']['pages']['columns'],
@@ -30,13 +27,7 @@ if (\TYPO3\CMS\Core\Utility\ExtensionManagementUtility::isLoaded('blog')) {
                         'allowLanguageSynchronization' => true,
                     ],
                 ],
-            ]
-        ]
-    );
-
-    $GLOBALS['TCA']['pages']['columns'] = array_replace_recursive(
-        $GLOBALS['TCA']['pages']['columns'],
-        [
+            ],
             'sidebar_active' => [
                 'label' => 'LLL:EXT:t3starter_blog_theme/Resources/Private/Language/locallang_db.xlf:pages.sidebar_active',
                 'config' => [
@@ -46,13 +37,7 @@ if (\TYPO3\CMS\Core\Utility\ExtensionManagementUtility::isLoaded('blog')) {
                         'allowLanguageSynchronization' => true,
                     ],
                 ],
-            ]
-        ]
-    );
-
-    $GLOBALS['TCA']['pages']['columns'] = array_replace_recursive(
-        $GLOBALS['TCA']['pages']['columns'],
-        [
+            ],
             'featured_image_post_active' => [
                 'label' => 'LLL:EXT:t3starter_blog_theme/Resources/Private/Language/locallang_db.xlf:pages.featured_image_post_active',
                 'config' => [
@@ -62,11 +47,11 @@ if (\TYPO3\CMS\Core\Utility\ExtensionManagementUtility::isLoaded('blog')) {
                         'allowLanguageSynchronization' => true,
                     ],
                 ],
-            ]
+            ],
         ]
     );
 
-    \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addFieldsToAllPalettesOfField(
+    ExtensionManagementUtility::addFieldsToAllPalettesOfField(
         'pages',
         'comments_active',
         'featured_image_post_active, related_posts_active, sidebar_active',
