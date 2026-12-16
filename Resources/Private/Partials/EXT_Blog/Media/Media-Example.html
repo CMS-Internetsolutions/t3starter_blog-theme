@@ -1,0 +1,59 @@
+<div class="container pt-5">
+    <div class="row">
+        <div class="col">
+
+            {f:cObject(typoscriptObjectPath: 'lib.renderContent', data: '{colPos: 0}')}
+
+            <strong>Count Fluid Alle Bilder: <f:count subject="{pagelevel.0.coremediafield}"/></strong>
+            <hr>
+            <f:for each="{pagelevel.0.coremediafield}" as="fileReference" iteration="iterator">
+
+                <f:if condition="{iterator.index} >= 0">
+
+                        <img src="{f:uri.image(src:'{fileReference.uid}',treatIdAsReference:'1', maxWidth:'350')}"
+                             class="img-fluid"
+                             width="350"
+                             height="auto"
+                             loading="lazy"
+                             title="{fileReference.title}"
+                             alt="{fileReference.alternative}"
+                        >
+
+                        <br>
+                        {fileReference.originalFile.size -> f:format.bytes()}
+                        <br>
+                        {fileReference.originalFile.name}
+                        <br>
+                        {fileReference.originalFile.publicUrl}
+                        <br>
+                        {fileReference.originalFile.extension}
+                        <br>
+                        {fileReference.description}
+                        <br>
+                    <a href="{fileReference.originalFile.publicUrl}" download>
+                        Download
+                    </a>
+
+                </f:if>
+<hr>
+
+            </f:for>
+
+            <div class="container">
+                <div class="blogcomments">
+                    <f:render section="renderPlugin" arguments="{listType: 'blog_comments'}" />
+                    <f:render section="renderPlugin" arguments="{listType: 'blog_commentform'}" />
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+</div>
+
+<f:section name="renderPlugin">
+
+    {blogvh:data.contentListOptions(listType: listType)}
+    <f:cObject typoscriptObjectPath="tt_content.list" data="{contentObjectData}" table="tt_content"/>
+
+</f:section>

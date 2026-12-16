@@ -1,0 +1,27 @@
+<div class="container">
+    <header>
+        <h1 class="mt-5 text-center">{data.title}</h1>
+    </header>
+    <f:if condition="{data.abstract}">
+        <f:then>
+            <p class="text-center">
+                <strong>
+                    {data.abstract}
+                </strong>
+            </p>
+        </f:then>
+    </f:if>
+
+    <f:render partial="EXT_Blog/Media/Featured_Image" arguments="{_all}"/>
+
+</div>
+<div class="container">
+    <f:render partial="EXT_Blog/Media/Media_layout_customer" arguments="{_all}"/>
+</div>
+
+<f:comment><!-- Sections --></f:comment>
+<f:comment><!-- Section Render Plugin used in each layout --></f:comment>
+<f:section name="renderPlugin">
+    {blogvh:data.contentListOptions(listType: listType)}
+    <f:cObject typoscriptObjectPath="tt_content" data="{contentObjectData}" table="tt_content"/>
+</f:section>

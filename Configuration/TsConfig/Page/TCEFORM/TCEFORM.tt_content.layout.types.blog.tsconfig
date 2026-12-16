@@ -1,0 +1,30 @@
+TCEFORM.tt_content.layout.types.blog_demandedposts{
+    # remove items
+    removeItems = 1,2,3
+    # Add another option:
+
+    altLabels.0 = List Demand Posts Layout:Cards (Default)
+
+    ## 1734035353
+    addItems.1734035353 = List Demand Post Layout:List
+    #addItems.1734035353 = LLL:EXT:my_ext/Resources/Private/Language/locallang.xlf:list_layout
+    # Add another one with localized label, icon and group
+    #addItems.1734035353 = LLL:EXT:my_ext/Resources/Private/Language/locallang.xlf:list_layout
+    addItems.1734035353.icon = EXT:site_mastertheme/Resources/Public/Icons/Extension.svg
+    addItems.1734035353.group = ist Demand Post
+}
+
+TCEFORM.tt_content.layout.types.blog_posts{
+    # remove items
+    removeItems = 1,2,3
+    # Add another option:
+
+    altLabels.0 = List Posts alle News Layout:Cards (Default)
+
+
+    ## 1733035353
+    addItems.1733035353 =  List Posts Layout:Cards (TODO)
+    addItems.1733035353.icon = EXT:site_mastertheme/Resources/Public/Icons/Extension.svg
+    addItems.1733035353.group = List Posts alle News
+
+}

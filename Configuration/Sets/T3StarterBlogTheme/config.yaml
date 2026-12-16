@@ -1,0 +1,4 @@
+name: t3starter/t3starter-blog-theme
+label: T3Starter Blog Theme
+dependencies:
+  - blog/integration

@@ -1,0 +1,10 @@
+<f:layout name="Post"/>
+<f:section name="Content">
+
+    <f:if condition="{settings.meta.postfooter.enable}">
+        <div class="d-flex flex-wrap align-items-center justify-content-center mt-n2">
+            <f:render partial="Meta/PostFooter" arguments="{_all}"/>
+        </div>
+    </f:if>
+
+</f:section>

@@ -1,0 +1,45 @@
+
+<article class="row g-0 border-0 mb-4">
+    <a class="col-sm-5 col-lg-4 bg-repeat-0 bg-size-cover bg-position-center rounded-5" href="blog-single-v1.html" style="background-image: url(assets/img/blog/list/01.jpg); min-height: 16rem" aria-label="Post image"></a>
+    <div class="col-sm-7 col-lg-8">
+        <div class="pt-4 pb-sm-4 ps-sm-4 pe-lg-4">
+            <h3>
+                <a href="blog-single-v1.html">Business strategy for a brand of vintage bags</a>
+            </h3>
+            <p class="d-sm-none d-md-block">Morbi et massa fames ac scelerisque sit commodo dignissim faucibus vel quisque proin lectus et massa fames ac scelerisque sit commodo dignissim. Tellus sagittis dolor pellentesque vel porttitor magna aliquet arcu. Interdum risus mauris pulvinar et vel morbi tellus, scelerisque vel metus ...</p>
+            <div class="d-flex flex-wrap align-items-center mt-n2">
+                <a class="nav-link text-body-secondary fs-sm fw-normal p-0 mt-2 me-3" href="#">
+                    6
+                    <svg class="fs-lg ms-1" width="1em" height="1em" viewBox="0 -300 300 300" fill="currentColor" aria-hidden="true" focusable="false"><path d="M239 -110 Q227 -110 216 -104 Q205 -98 199 -89 L108 -136 Q110 -146 110 -151 L110 -159 L204 -207 Q210 -200 219 -195 Q229 -191 239 -191 Q258 -191 272 -205 Q286 -219 286 -238 Q286 -258 271 -271 Q257 -285 237 -285 Q218 -285 204 -271 Q190 -257 190 -237 Q190 -232 193 -222 L103 -175 Q96 -185 85 -191 Q75 -197 63 -197 Q43 -197 29 -183 Q15 -170 15 -150 Q15 -130 29 -116 Q43 -102 63 -102 Q73 -102 82 -106 Q91 -111 97 -119 L191 -70 L191 -62 Q191 -43 205 -29 Q219 -15 238 -15 Q258 -15 272 -29 Q286 -43 286 -62 Q286 -82 272 -96 Q258 -110 239 -110 Z M237 -265 Q249 -265 257 -257 Q265 -249 265 -237 Q265 -226 257 -218 Q249 -210 237 -210 Q226 -210 218 -218 Q210 -226 210 -237 Q210 -249 218 -257 Q226 -265 237 -265 Z M63 -123 Q51 -123 43 -131 Q35 -139 35 -150 Q35 -161 43 -169 Q51 -177 62 -177 Q74 -177 82 -169 Q90 -161 90 -150 Q90 -139 82 -131 Q74 -123 63 -123 Z M237 -35 Q226 -35 218 -43 Q210 -51 210 -62 Q210 -74 218 -82 Q226 -90 237 -90 Q249 -90 257 -82 Q265 -74 265 -62 Q265 -51 257 -43 Q249 -35 237 -35 Z" /></svg>
+                </a>
+                <a class="nav-link text-body-secondary fs-sm fw-normal d-flex align-items-end p-0 mt-2" href="#">
+                    12
+                    <svg class="fs-lg ms-1" width="1em" height="1em" viewBox="0 -300 300 300" fill="currentColor" aria-hidden="true" focusable="false"><path d="M50 -265 Q44 -265 39 -260 Q35 -256 35 -250 L35 -125 Q35 -119 40 -114 Q42 -112 45 -110 Q49 -109 51 -109 L101 -109 Q105 -109 108 -106 Q111 -103 111 -99 L111 -56 L171 -106 Q174 -109 177 -109 L252 -109 Q259 -109 264 -114 Q266 -116 267 -119 Q269 -122 269 -125 L269 -250 Q269 -256 264 -261 Q262 -263 258 -264 Q255 -266 252 -266 L50 -266 L50 -265 Z M26 -274 Q36 -285 50 -285 L250 -285 Q264 -285 274 -275 Q284 -265 284 -251 L284 -126 Q284 -112 274 -102 Q264 -93 250 -93 L179 -93 L106 -33 Q103 -29 97 -31 Q91 -33 91 -40 L91 -93 L50 -93 Q36 -93 26 -103 Q16 -113 16 -126 L16 -250 Q15 -257 18 -263 Q21 -269 26 -274 Z" /></svg>
+                </a>
+                <span class="fs-xs opacity-20 mt-2 mx-3">|</span>
+                <span class="fs-sm text-body-secondary mt-2">8 hours ago</span>
+                <span class="fs-xs opacity-20 mt-2 mx-3">|</span>
+                <a class="badge text-nav fs-xs border" href="#">Business</a>
+            </div>
+        </div>
+    </div>
+</article>
+
+<article class="postlist__post" data-blog-tag="{f:if(condition: post.tags, then: post.tags.0.uid, else: 0)}" data-blog-category="{f:if(condition: post.categories, then: post.categories.0.uid, else: 0)}">
+    <f:if condition="{post.featuredImage}">
+        <blogvh:link.post post="{post}" class="postlist__featuredimage" additionalAttributes="{aria-hidden: 'true'}" tabindex="-1">
+            <f:render partial="General/FeaturedImage" arguments="{image: post.featuredImage, settings: settings.lists.featuredImage}" />
+        </blogvh:link.post>
+    </f:if>
+    <h3 class="postlist__posttitle" itemprop="name"><blogvh:link.post post="{post}" /></h3>
+    <f:render partial="Meta/ListHeader" arguments="{_all}" />
+    <f:if condition="{post.abstract}">
+        <f:then>
+            <p class="postlist__postdescription" itemprop="description">{post.abstract}</p>
+        </f:then>
+        <f:else>
+            <p class="postlist__postdescription" itemprop="description">{post.description}</p>
+        </f:else>
+    </f:if>
+    <f:render partial="Meta/ListFooter" arguments="{_all}" />
+</article>

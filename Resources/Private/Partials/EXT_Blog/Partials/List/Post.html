@@ -1,0 +1,56 @@
+<f:comment><!--  Blog list ALLE Posts layout CE blog_posts --></f:comment>
+<f:if condition="{data.layout} == 0">
+    <f:then>
+        <section class="col-sm-6 col-lg-4 masonry-grid-item">
+            <article class="card border-3 border border-primary bg-light rounded-1">
+
+                <f:render partial="General/ListDemandLayout01"
+                          arguments="{image: post.featuredImage, settings: settings.lists.featuredImage}"/>
+
+                <div class="card-body pb-4">
+                    <div class="d-flex align-items-baseline mb-4 mt-n1">
+
+                <span class="fs-sm text-body-secondary">
+                    <time datetime="{f:format.date(format: '%Y-%m-%dT%H:%M:%S-%z', date: post.publishDate)}"
+                          itemprop="datepublished">{f:format.date(format: '%d.%m.%Y', date: post.publishDate)}</time>
+                </span>
+
+                        <span class="fs-xs opacity-0 mx-3">|</span>
+                        <f:if condition="{post.categories}">
+                            <f:render partial="Meta/Rendering/Item" arguments="{name: name, icon: icon, prefix: prefix}"
+                                      contentAs="content">
+                                <f:for each="{post.categories}" as="postCategory">
+                                    <blogvh:link.category category="{postCategory}"
+                                                          class="badge text-nav fs-xs border"/>
+                                </f:for>
+                            </f:render>
+                        </f:if>
+
+                    </div>
+                    <h3 class="h4 card-title">
+                        <blogvh:link.post post="{post}"/>
+                    </h3>
+                    <p class="card-text">
+                        <f:if condition="{post.abstract}">
+                            {post.abstract -> f:format.crop(maxCharacters: 200)}
+                        </f:if>
+                    </p>
+                </div>
+                <div class="card-footer pt-2 border-0">
+                    <blogvh:link.post post="{post}" class="btn btn-primary">Entdecken Sie mehr</blogvh:link.post>
+                </div>
+
+            </article>
+        </section>
+    </f:then>
+</f:if>
+
+<f:if condition="{data.layout} == 1733035353">
+    <f:then>
+        <section class="col-12">
+            <article class="card border-3 border border-primary bg-light rounded-1">
+                {data.layout} == Data Layout (Resources/Private/Pages/Partials/EXT_Blog/Partials/List/Post.html)
+            </article>
+        </section>
+    </f:then>
+</f:if>

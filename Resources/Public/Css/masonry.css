@@ -1,0 +1,3 @@
+[data-masonry] > .masonry-grid-item {
+    margin-bottom: var(--bs-gutter-y, 0);
+}

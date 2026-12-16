@@ -1,0 +1,22 @@
+<!--suppress HtmlRequiredLangAttribute -->
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+
+
+<f:if condition="{image}">
+    <f:comment><!--
+    <f:variable name="height" value="{f:if(condition: settings.height, then: settings.height, else: '400c')}" />
+    <f:variable name="width" value="{f:if(condition: settings.width, then: settings.width, else: '1140')}" />
+    --></f:comment>
+
+    {f:variable(name: 'var_image', value: '{f:uri.image(image: image, width: 555, )}')}
+
+    <img class="card-img-mansonary d-block mx-auto img-fluid rounded-top-1 rounded-bottom-0" src="{var_image}" width="555" alt="Post image {image.originalResource.alternative}">
+
+</f:if>
+
+
+</html>
+
+
+

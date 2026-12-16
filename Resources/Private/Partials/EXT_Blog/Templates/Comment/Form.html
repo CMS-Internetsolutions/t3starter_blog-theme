@@ -1,0 +1,17 @@
+<f:layout name="Post" />
+<f:section name="Content">
+
+    <f:if condition="{post} && {settings.comments.active}">
+        <f:asset.css identifier="BlogPostFormStylesheet">
+            body { overflow-x: hidden; }
+        </f:asset.css>
+        <hr>
+        <div class="postcommentsform mt-3" id="postcommentform-{post.uid}">
+            <f:variable name="formName" value="Local" />
+            <f:if condition="{settings.comments.disqus._typoScriptNodeValue}"><f:variable name="formName" value="Disqus" /></f:if>
+            <f:if condition="{post.commentsActive}"><f:else><f:variable name="formName" value="Closed" /></f:else></f:if>
+            <f:render partial="Comments/Form/{formName}" arguments="{_all}" />
+        </div>
+    </f:if>
+
+</f:section>

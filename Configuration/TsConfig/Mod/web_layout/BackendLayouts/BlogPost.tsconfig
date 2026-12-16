@@ -1,0 +1,23 @@
+mod.web_layout.BackendLayouts.BlogPost{
+    #BlogPost.html (Resources/Private/Pages/Templates/BlogPost.html)
+    title = Blog Post (Article)
+    icon = EXT:site_mastertheme/Resources/Public/Icons/Backendlayouts/mimetypes-x-content-template.png
+    config {
+        backend_layout {
+            doktype = 137
+            colCount = 1
+            rowCount = 1
+            rows {
+                1 {
+                    columns {
+                        1 {
+                            name = Blog Post
+                            colPos = 0
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

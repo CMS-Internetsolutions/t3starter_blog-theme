@@ -1,0 +1,40 @@
+RoleDefinitions:
+  -
+    identifier: T3STARTER_BLOG_THEME
+    title: '[Role] Blog_User'
+    TSconfig: ''
+    pagetypes_select:
+      - 137
+      - 138
+    tables_select:
+      - tx_blog_domain_model_author
+      - tx_blog_domain_model_comment
+      - tx_blog_domain_model_tag
+    tables_modify:
+      - tx_blog_domain_model_author
+      - tx_blog_domain_model_comment
+      - tx_blog_domain_model_tag
+    groupMods:
+      - blog_BlogBlogComments
+      - blog_BlogBlogPosts
+    file_permissions: []
+    allowed_languages: { }
+    explicit_allowdeny:
+      tt_content:
+        - 'CType:blog_archive'
+        - 'CType:blog_authorposts'
+        - 'CType:blog_authors'
+        - 'CType:blog_category'
+        - 'CType:blog_commentform'
+        - 'CType:blog_comments'
+        - 'CType:blog_demandedposts'
+        - 'CType:blog_footer'
+        - 'CType:blog_header'
+        - 'CType:blog_latestposts'
+        - 'CType:blog_posts'
+        - 'CType:blog_relatedposts'
+        - 'CType:blog_sidebar'
+        - 'CType:blog_tag'
+    non_exclude_fields:
+      tx_blog_domain_model_author:
+        - sys_language_uid

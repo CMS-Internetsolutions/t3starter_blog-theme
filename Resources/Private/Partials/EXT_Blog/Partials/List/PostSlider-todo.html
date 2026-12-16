@@ -1,0 +1,48 @@
+<section class="postslider position-relative min-vh-100 py-5" data-bs-theme="light">
+
+    <div class="swiper swiper-scale-effect position-absolute top-0 start-0 w-100 h-100" data-swiper-options='{
+          "effect": "fade",
+          "speed": 800,
+          "autoplay": {
+            "delay": 7000,
+            "disableOnInteraction": false
+          },
+          "pagination": {
+            "el": ".swiper-pagination",
+            "clickable": true
+          }
+        }'>
+        <div class="swiper-wrapper">
+
+            <f:for each="{posts}" iteration="iterator" as="post">
+                <div class="swiper-slide">
+                    <div class="swiper-slide-cover bg-position-top-center py-5" style="background-image: url(/fileadmin/user_upload/template-bel/DEV/test-intdro.jpg);"></div>
+                    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black opacity-30"></div>
+
+                    <div class="container position-relative z-5 py-sm-4 py-lg-5 mt-5">
+                    <div class="row pt-lg-2 py-xl-4 py-xxl-5 mb-md-4 mb-lg-5">
+                        <div class="col-md-10 col-lg-9 col-xl-8 col-xxl-7 pt-5 mb-5">
+                            <h1 class="display-2 text-light text-uppercase pb-sm-2 pb-md-3">Decor to create comfort at home</h1>
+                            <p class="text-light opacity-70 pb-3 pb-md-4 mb-3" style="max-width: 520px;">On the site you will find all the wonderful decor items from photo frames to tablecloths for the dining table</p><a class="btn btn-outline-light" href="shop-catalog.html">Explore the catalog</a>
+                        </div>
+                    </div>
+                    </div>
+
+
+
+                </div>
+            </f:for>
+
+
+
+        </div>
+
+
+
+        <div class="swiper-pagination mb-4"></div>
+    </div>
+
+
+</section>
+
+

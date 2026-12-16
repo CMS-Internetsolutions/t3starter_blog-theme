@@ -1,0 +1,13 @@
+<f:variable name="name">categories</f:variable>
+<f:if condition="{post.categories}">
+    <f:render partial="Meta/Rendering/Item" arguments="{name: name}" contentAs="content">
+        <f:for each="{post.categories}" as="postCategory">
+            <blogvh:link.category category="{postCategory}" class="badge text-nav fs-xs border"/>
+        </f:for>
+        <span class="fs-xs opacity-20 mt-2 mx-3">|</span>
+    </f:render>
+</f:if>
+
+
+
+

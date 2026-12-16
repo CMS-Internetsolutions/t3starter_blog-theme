@@ -1,0 +1,23 @@
+<f:if condition="{image}">
+    <f:comment><!--
+    <f:variable name="height" value="{f:if(condition: settings.height, then: settings.height, else: '400c')}" />
+    <f:variable name="width" value="{f:if(condition: settings.width, then: settings.width, else: '1140')}" />
+    --></f:comment>
+
+    {f:variable(name: 'bgpath', value: '{f:uri.image(image: image, maxHeight: 350, )}')}
+
+    <div class="col-sm-4 position-relative bg-position-center bg-repeat-0 bg-size-cover"
+         style="background-image: url({bgpath}); min-height: 15rem;">
+
+        <f:comment><!-- Link Image --></f:comment>
+        <f:comment><!--
+        <a href="blog-single.html" class="position-absolute top-0 start-0 w-100 h-100"
+           aria-label="Read more">
+        </a>
+        --></f:comment>
+
+    </div>
+
+
+</f:if>
+

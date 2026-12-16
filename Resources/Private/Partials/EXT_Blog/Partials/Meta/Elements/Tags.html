@@ -1,0 +1,13 @@
+<f:variable name="name">tags</f:variable>
+<f:variable name="icon"><f:render partial="General/BlogIcons" section="Tag" optional="true" /></f:variable>
+<f:variable name="prefix"><f:translate key="meta.tags.tag"/></f:variable>
+
+<f:if condition="{post.tags}">
+    <f:render partial="Meta/Rendering/Item" arguments="{name: name}" contentAs="content">
+        <f:for each="{post.tags}" as="postTag">
+            <span class="text-primary"># </span>
+            <blogvh:link.tag tag="{postTag}" class="post-tags text-decoration-none fs-sm text-body-secondary mt-2 me-1"/>
+        </f:for>
+        <span class="fs-xs opacity-20 mt-2 mx-3">|</span>
+    </f:render>
+</f:if>

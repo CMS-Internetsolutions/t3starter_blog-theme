@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="de" datatype="plaintext" original="EXT:t3starter_blog_theme/Resources/Private/Language/locallang_db.xlf" product-name="t3starter_blog_theme">
+		<header/>
+		<body>
+			<trans-unit id="pages.related_posts_active" resname="pages.related_posts_active">
+				<source>Show related posts</source>
+				<target>Ähnliche Beiträge anzeigen</target>
+			</trans-unit>
+			<trans-unit id="pages.sidebar_active" resname="pages.sidebar_active">
+				<source>Show sidebar</source>
+				<target>Seitenleiste anzeigen</target>
+			</trans-unit>
+			<trans-unit id="pages.featured_image_post_active" resname="pages.featured_image_post_active">
+				<source>Show featured image in post</source>
+				<target>Beitragsbild im Beitrag anzeigen</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

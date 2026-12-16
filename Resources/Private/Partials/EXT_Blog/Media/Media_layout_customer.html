@@ -1,0 +1,109 @@
+<div class="container pt-5 media-layout-0">
+    <div class="row">
+        <div class="col">
+
+            {f:cObject(typoscriptObjectPath: 'lib.renderContent', data: '{colPos: 0}')}
+
+            <f:if condition="{coremediafield}">
+                <div class="container col-lg-12 pt-1">
+                    <h2 class="pb-1 mt-1 border-bottom">
+                        Download <span class="fs-base fw-normal text-body-secondary">(<f:count subject="{coremediafield}"/> Dateien)</span>
+                    </h2>
+
+                    <f:for each="{coremediafield}" as="fileReference" iteration="iterator">
+                        <f:if condition="{iterator.index} >= 0">
+
+                            <div class="blogmedia d-sm-flex align-items-center border-bottom py-4">
+                                <a class="d-inline-block flex-shrink-0 mb-2 mb-sm-0"
+                                   href="{fileReference.originalFile.publicUrl}" target="_blank">
+                                    <img src="{f:uri.image(src:'{fileReference.uid}',treatIdAsReference:'1', maxWidth:'475')}"
+                                         class="img-fluid"
+                                         width="350"
+                                         height="auto"
+                                         loading="lazy"
+                                         title="{fileReference.title}"
+                                         alt="{fileReference.alternative}"
+                                         style="background: #FFFFFF"
+                                    >
+                                </a>
+                                <div class="w-100 pt-1 ps-sm-4">
+                                    <div class="d-flex">
+                                        <div class="me-3">
+
+                                            <div class="d-sm-flex flex-wrap">
+                                                <div class="text-body-secondary fs-sm me-3">
+
+                                                    <f:if condition="{fileReference.description}">
+                                                        <f:then>
+                                                            {fileReference.description}
+                                                        </f:then>
+                                                        <f:else>
+                                                            Lizens : © Alle Rechte vorbehalten
+                                                        </f:else>
+                                                    </f:if>
+                                                    <br>
+                                                    {fileReference.originalFile.extension}: <span class="text-dark fw-medium">{fileReference.originalFile.name}</span><br>
+                                                    Dateigröße:  <span class="text-dark fw-medium">{fileReference.originalFile.size -> f:format.bytes()}</span>
+                                                </div>
+                                                <div class="text-body-secondary h-100 fs-sm me-3">
+                                                    <a class="fs-xl p-2 mt-1 d-block downloadicon" href="{fileReference.originalFile.publicUrl}" download data-bs-toggle="tooltip" aria-label="Download" data-bs-original-title="Download {fileReference.originalFile.extension} ({fileReference.originalFile.size -> f:format.bytes()})">
+                                                        <svg
+                                                            width="20"
+                                                            height="16"
+                                                            viewBox="0 0 20 16"
+                                                            version="1.1"
+                                                            id="svg2"
+                                                            xmlns="http://www.w3.org/2000/svg"
+                                                            xmlns:svg="http://www.w3.org/2000/svg">
+                                                            <style
+                                                                id="style2">#downloadicon {  }
+                                                            </style>
+                                                            <defs
+                                                                id="defs2" />
+                                                            <g
+                                                                id="g2"
+                                                                transform="translate(-2,-4)">
+                                                                <path
+                                                                    d="m 12,16 4,-5 H 13 V 4 h -2 v 7 H 8 Z"
+                                                                    id="path1"
+                                                                    style="fill:currentColor;fill-opacity:1" />
+                                                                <path
+                                                                    d="M 20,18 H 4 V 11 H 2 v 7 c 0,1.103 0.897,2 2,2 h 16 c 1.103,0 2,-0.897 2,-2 v -7 h -2 z"
+                                                                    id="path2"
+                                                                    style="fill:currentColor;fill-opacity:1" />
+                                                            </g>
+                                                        </svg>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </f:if>
+                    </f:for>
+
+                </div>
+            </f:if>
+
+            <div class="container">
+                <div class="blogcomments">
+                    <f:render section="renderPlugin" arguments="{listType: 'blog_comments'}"/>
+                    <f:render section="renderPlugin" arguments="{listType: 'blog_commentform'}"/>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+
+</div>
+
+<f:section name="renderPlugin">
+
+    {blogvh:data.contentListOptions(listType: listType)}
+    <f:cObject typoscriptObjectPath="tt_content" data="{contentObjectData}" table="tt_content"/>
+
+</f:section>

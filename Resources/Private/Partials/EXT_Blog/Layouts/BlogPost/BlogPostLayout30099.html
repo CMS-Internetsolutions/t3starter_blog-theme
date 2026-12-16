@@ -1,0 +1,16 @@
+<f:comment><!-- Post content --></f:comment>
+<section class="container-fluid g-4 pt-2 mt-md-2 mt-lg-2 mt-xl-3">
+    <div class="justify-content-center pt-xxl-2">
+
+        <f:comment><!---- colPos 0 ----></f:comment>
+        {f:cObject(typoscriptObjectPath: 'lib.renderContent', data: '{colPos: 0}')}
+
+    </div>
+</section>
+
+<f:comment><!-- Sections --></f:comment>
+<f:comment><!-- Section Render Plugin used in each layout --></f:comment>
+<f:section name="renderPlugin">
+    {blogvh:data.contentListOptions(listType: listType)}
+    <f:cObject typoscriptObjectPath="tt_content" data="{contentObjectData}" table="tt_content"/>
+</f:section>

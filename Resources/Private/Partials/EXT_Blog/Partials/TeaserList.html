@@ -1,0 +1,88 @@
+<f:if condition="{data.layout} == 0">
+    <f:then>
+        <f:asset.css identifier="masonryCSSIdentifier" href="EXT:t3starter_blog_theme/Resources/Public/Css/masonry.css" />
+        <f:asset.script identifier="masonryJavascriptIdentifier" src="EXT:t3starter_blog_theme/Resources/Public/JavaScript/masonry/masonry.pkgd.min.js" defer="true" />
+        <f:asset.script identifier="masonryLayoutOnImages" src="EXT:t3starter_blog_theme/Resources/Public/JavaScript/masonry/masonry-layout.js" defer="true" />
+        <div class="postlist{f:if(condition: type, then: ' postlist--{type}')}">
+            <f:if condition="{pagination.paginatedItems}">
+                <f:if condition="{pagination.numberOfPages} > 1">
+                    <f:if condition="{settings.lists.pagination.insertAbove}">
+                        <f:render partial="Pagination/Pagination" arguments="{pagination: pagination}" />
+                    </f:if>
+                </f:if>
+            </f:if>
+            <div class="row g-4 {f:if(condition: type, then: ' blogPlugin--{type}')}"
+                 data-masonry='{"itemSelector": ".masonry-grid-item", "percentPosition": true }'
+                 data-blog-postcount="{posts -> f:count()}">
+                <f:if condition="{pagination.paginatedItems}">
+                    <f:then>
+                        <f:for each="{pagination.paginatedItems}" iteration="iterator" as="post">
+                            <blogvh:cache post="{post}"/>
+                            <f:render partial="List/Post" arguments="{_all}"/>
+                        </f:for>
+                    </f:then>
+                    <f:else>
+                        <f:for each="{posts}" iteration="iterator" as="post">
+                            <blogvh:cache post="{post}"/>
+                            <f:render partial="List/Post" arguments="{_all}"/>
+                        </f:for>
+                    </f:else>
+                </f:if>
+            </div>
+            <f:if condition="{pagination.paginatedItems}">
+                <f:if condition="{pagination.numberOfPages} > 1">
+                    <f:if condition="{settings.lists.pagination.insertBelow}">
+                        <f:render partial="Pagination/Pagination" arguments="{pagination: pagination}" />
+                    </f:if>
+                </f:if>
+            </f:if>
+        </div>
+    </f:then>
+</f:if>
+
+<f:if condition="{data.layout} == 1734035353">
+    <f:then>
+        <div class="postlist{f:if(condition: type, then: ' postlist--{type}')}">
+            <f:if condition="{pagination.paginatedItems}">
+                <f:if condition="{pagination.numberOfPages} > 1">
+                    <f:if condition="{settings.lists.pagination.insertAbove}">
+                        <f:render partial="Pagination/Pagination" arguments="{pagination: pagination}" />
+                    </f:if>
+                </f:if>
+            </f:if>
+            <div class="row g-4 {f:if(condition: type, then: ' blogPlugin--{type}')}"
+                 data-blog-postcount="{posts -> f:count()}">
+                <f:if condition="{pagination.paginatedItems}">
+                    <f:then>
+                        <f:for each="{pagination.paginatedItems}" iteration="iterator" as="post">
+                            <blogvh:cache post="{post}"/>
+                            <f:render partial="List/PostList" arguments="{_all}"/>
+                        </f:for>
+                    </f:then>
+                    <f:else>
+                        <f:for each="{posts}" iteration="iterator" as="post">
+                            <blogvh:cache post="{post}"/>
+                            <f:render partial="List/PostList" arguments="{_all}"/>
+                        </f:for>
+                    </f:else>
+                </f:if>
+            </div>
+            <f:if condition="{pagination.paginatedItems}">
+                <f:if condition="{pagination.numberOfPages} > 1">
+                    <f:if condition="{settings.lists.pagination.insertBelow}">
+                        <f:render partial="Pagination/Pagination" arguments="{pagination: pagination}" />
+                    </f:if>
+                </f:if>
+            </f:if>
+        </div>
+    </f:then>
+</f:if>
+
+<f:if condition="{data.layout}">
+    <f:then>
+        Data Layout: {data.layout}
+    </f:then>
+</f:if>
+
+
+

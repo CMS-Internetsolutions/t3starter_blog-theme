@@ -1,0 +1,60 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+
+<f:if condition="{pagination.numberOfPages} > 1">
+    <nav aria-label="{f:translate(key: 'pagination.aria.label', extensionName: 'Blog')}" class="mt-4">
+        <ul class="pagination justify-content-center mb-4">
+            <f:if condition="{pagination.previousPageNumber}">
+                <li class="page-item">
+                    <f:variable name="ariaLabel"><f:translate key="pagination.aria.goto.previous" extensionName="Blog" /></f:variable>
+                    <a class="page-link" href="{f:uri.action(arguments: {currentPage: pagination.previousPageNumber}, addQueryString: 1)}" aria-label="{ariaLabel}" rel="prev">
+                        <f:translate key="pagination.previous" extensionName="Blog" />
+                    </a>
+                </li>
+            </f:if>
+
+            <f:if condition="{pagination.lessPages}">
+                <li class="page-item">
+                    <f:variable name="ariaLabel"><f:translate key="pagination.aria.goto.page" arguments="{0: pagination.firstPageNumber}" extensionName="Blog" /></f:variable>
+                    <a class="page-link" href="{f:uri.action(arguments: {currentPage: pagination.firstPageNumber}, addQueryString: 1)}" aria-label="{ariaLabel}">{pagination.firstPageNumber}</a>
+                </li>
+                <li class="page-item disabled" aria-hidden="true"><span class="page-link">…</span></li>
+            </f:if>
+
+            <f:for each="{pagination.displayPageNumbers}" as="pageNumber">
+                <f:if condition="{pageNumber} == {pagination.currentPageNumber}">
+                    <f:then>
+                        <li class="page-item active" aria-current="page">
+                            <span class="page-link">{pageNumber}</span>
+                        </li>
+                    </f:then>
+                    <f:else>
+                        <li class="page-item">
+                            <f:variable name="ariaLabel"><f:translate key="pagination.aria.goto.page" arguments="{0: pageNumber}" extensionName="Blog" /></f:variable>
+                            <a class="page-link" href="{f:uri.action(arguments: {currentPage: pageNumber}, addQueryString: 1)}" aria-label="{ariaLabel}">{pageNumber}</a>
+                        </li>
+                    </f:else>
+                </f:if>
+            </f:for>
+
+            <f:if condition="{pagination.morePages}">
+                <li class="page-item disabled" aria-hidden="true"><span class="page-link">…</span></li>
+                <li class="page-item">
+                    <f:variable name="ariaLabel"><f:translate key="pagination.aria.goto.page" arguments="{0: pagination.lastPageNumber}" extensionName="Blog" /></f:variable>
+                    <a class="page-link" href="{f:uri.action(arguments: {currentPage: pagination.lastPageNumber}, addQueryString: 1)}" aria-label="{ariaLabel}">{pagination.lastPageNumber}</a>
+                </li>
+            </f:if>
+
+            <f:if condition="{pagination.nextPageNumber}">
+                <li class="page-item">
+                    <f:variable name="ariaLabel"><f:translate key="pagination.aria.goto.next" extensionName="Blog" /></f:variable>
+                    <a class="page-link" href="{f:uri.action(arguments: {currentPage: pagination.nextPageNumber}, addQueryString: 1)}" aria-label="{ariaLabel}" rel="next">
+                        <f:translate key="pagination.next" extensionName="Blog" />
+                    </a>
+                </li>
+            </f:if>
+        </ul>
+    </nav>
+</f:if>
+
+</html>

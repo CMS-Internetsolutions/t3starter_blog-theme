@@ -1,0 +1,8 @@
+<f:if condition="!{name}"><f:variable name="name">default</f:variable></f:if>
+<div class="postmetagroup__item postmetagroup__item--{name} fs-sm text-body-primary">
+    <f:if condition="{icon}">
+            {icon -> f:format.raw()}
+    </f:if>
+        <f:if condition="{prefix}">{prefix -> f:format.raw()}</f:if>
+        <f:if condition="{content}">{content -> f:format.raw()}</f:if>
+</div>

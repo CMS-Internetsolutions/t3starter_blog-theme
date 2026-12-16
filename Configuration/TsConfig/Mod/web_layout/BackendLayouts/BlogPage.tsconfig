@@ -1,0 +1,76 @@
+mod.web_layout.BackendLayouts.BlogPage{
+    #BlogPost.html (Resources/Private/Pages/Templates/BlogPage.html)
+    title = Blog Page (Blog List)
+    icon = EXT:site_mastertheme/Resources/Public/Icons/Backendlayouts/mimetypes-x-content-template.png
+    config {
+        backend_layout {
+            doktype = 138
+            colCount = 1
+            rowCount = 4
+            rows {
+
+                1 {
+                    columns {
+                        1 {
+                            # Header/Teaser 100%
+                            name = LLL:EXT:site_mastertheme/Resources/Private/Language/backendlayout/locallang.xlf:titlecolpos.Teaserinherit
+                            colPos = 1
+                            allowed {
+                                # caution content elements will be deleted if set incorrectly, disallowed is the better solution.
+                            }
+
+                            disallowed {
+                                #CType =
+                            }
+                        }
+                    }
+                }
+
+                2 {
+                    columns {
+                        1 {
+                            #name = Maincontent
+                            name = LLL:EXT:site_mastertheme/Resources/Private/Language/backendlayout/locallang.xlf:titlecolpos.Maincontentinherit
+                            colPos = 0
+                            allowed {
+                                # caution content elements will be deleted if set incorrectly, disallowed is the better solution.
+                            }
+
+                            disallowed {
+                                #CType =
+                            }
+                        }
+                    }
+                }
+
+                3 {
+                    columns {
+                        1 {
+                            #name = Maincontent 100%
+                            name = LLL:EXT:site_mastertheme/Resources/Private/Language/backendlayout/locallang.xlf:titlecolpos.MaincontentinheritFull
+                            colPos = 2
+                            allowed {
+                                # caution content elements will be deleted if set incorrectly, disallowed is the better solution.
+                            }
+
+                            disallowed {
+                                #CType = t3starterfooter_footer01,t3starternav_nav01,t3startersnowstorm_snowstorm
+                            }
+                        }
+                    }
+                }
+
+                999 {
+                    columns {
+                        1 {
+                            name = ColPos 999 hidden
+                            colPos = 999
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+}
+

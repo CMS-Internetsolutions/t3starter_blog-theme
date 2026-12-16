@@ -1,0 +1,20 @@
+<f:layout name="Post"/>
+<f:section name="Content">
+
+    <f:comment><!-- Page header --></f:comment>
+    <section class="container py-lg-5 mt-lg-5 mb-3 mb-lg-3 mb-xl-4">
+        <f:comment><!-- Post title + post meta --></f:comment>
+        <f:if condition="{post.title}">
+            <h1 class="display-4 text-center pb-2 pb-lg-3">{post.title}</h1>
+        </f:if>
+        <f:if condition="{settings.meta.postheader.enable}">
+            <div class="d-flex flex-wrap align-items-center justify-content-center mt-n2">
+                <f:render partial="Meta/PostHeader" arguments="{_all}"/>
+            </div>
+        </f:if>
+    </section>
+
+</f:section>
+
+
+

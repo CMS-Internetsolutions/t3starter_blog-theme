@@ -1,0 +1,17 @@
+#remove Extension T3G Blog CSS
+page.includeCSSLibs.blogFrontend >
+
+lib.fluidPage.templateRootPaths.114 = EXT:t3starter_blog_theme/Resources/Private/Templates/
+lib.fluidPage.partialRootPaths.114 = EXT:t3starter_blog_theme/Resources/Private/Partials/
+
+plugin.tx_blog.view.templateRootPaths.20 = EXT:t3starter_blog_theme/Resources/Private/Partials/EXT_Blog/Templates/
+plugin.tx_blog.view.partialRootPaths.20 = EXT:t3starter_blog_theme/Resources/Private/Partials/EXT_Blog/Partials/
+plugin.tx_blog.view.layoutRootPaths.20 = EXT:t3starter_blog_theme/Resources/Private/Partials/EXT_Blog/Layouts/
+
+lib.fluidPage.dataProcessing.124354 = TYPO3\CMS\Frontend\DataProcessing\FilesProcessor
+lib.fluidPage.dataProcessing.124354 {
+    references.fieldName = featured_image
+    references.table = pages
+    as = blogfeaturedimage
+    processingConfiguration.legacyReturn = 0
+}

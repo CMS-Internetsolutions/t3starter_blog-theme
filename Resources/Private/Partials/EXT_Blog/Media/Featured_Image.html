@@ -1,0 +1,13 @@
+<f:for each="{blogfeaturedimage}" as="fileReference" iteration="iterator">
+    <f:if condition="{iterator.index} >= 0">
+        <f:link.typolink class="{todo_constant_classbrand} {classdarkmode}" parameter="{file.link}">
+            <img src="{f:uri.image(src:'{fileReference.uid}',treatIdAsReference:'1', maxWidth:'800')}"
+                 class="d-block mx-auto blogimage"
+                 width="800"
+                 height="auto"
+                 loading="lazy"
+                 title="{fileReference.title}"
+                 alt="{fileReference.alternative}">
+        </f:link.typolink>
+    </f:if>
+</f:for>
