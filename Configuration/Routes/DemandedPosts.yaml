@@ -1,0 +1,18 @@
+routeEnhancers:
+  BlogDemandedPosts:
+    type: Extbase
+    extension: Blog
+    plugin: DemandedPosts
+    routes:
+      - routePath: '/page-{page}'
+        _controller: 'Post::listByDemand'
+        _arguments:
+          page: 'currentPage'
+    defaultController: 'Post::listByDemand'
+    requirements:
+      page: '\d+'
+    aspects:
+      page:
+        type: StaticRangeMapper
+        start: '1'
+        end: '99'
