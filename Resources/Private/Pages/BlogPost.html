@@ -8,11 +8,11 @@
     <f:comment><!-- Todo1: Move Custom to Sitepackage Todo2: xx --></f:comment>
 
     <f:comment><!-- BlogPostLayout0 (Header/Parallax) --></f:comment>
-    <f:if condition="{data.layout} == 0">
+    <f:if condition="{page.pageRecord.layout} == 0">
         <f:then>
             <f:comment><!-- Breadcrumb / BlogPostLayout0 --></f:comment>
             <section id="pageContent" class="main_content {class_maincontent} {f:if(condition: '{colpos_1_has_content}', then: ' colpos_1_has_content', else: ' colpos_1_has_no_content')}">
-                <f:if condition="{data.tx_t3starter_breadcrumb} = 1">
+                <f:if condition="{page.pageRecord.tx_t3starter_breadcrumb} = 1">
                     <f:then>
                         <f:comment><!-- Breadcrumb --></f:comment>
                         <f:render partial="Breadcrumb.html" arguments="{_all}"/>
@@ -29,11 +29,11 @@
     </f:if>
 
     <f:comment><!-- BlogPostLayout30099 (Blank colPos0) --></f:comment>
-    <f:if condition="{data.layout} == 30099">
+    <f:if condition="{page.pageRecord.layout} == 30099">
         <f:then>
             <f:comment><!-- Breadcrumb / BlogPostLayout0 --></f:comment>
             <section id="pageContent" class="main_content {class_maincontent} {f:if(condition: '{colpos_1_has_content}', then: ' colpos_1_has_content', else: ' colpos_1_has_no_content')}">
-                <f:if condition="{data.tx_t3starter_breadcrumb} = 1">
+                <f:if condition="{page.pageRecord.tx_t3starter_breadcrumb} = 1">
                     <f:then>
                         <f:comment><!-- Breadcrumb --></f:comment>
                         <f:render partial="Breadcrumb.html" arguments="{_all}"/>
@@ -50,11 +50,11 @@
     </f:if>
 
     <f:comment><!-- BlogPostLayout99999 (Custom see Sitepackage) --></f:comment>
-    <f:if condition="{data.layout} == 99999">
+    <f:if condition="{page.pageRecord.layout} == 99999">
         <f:then>
             <f:comment><!-- Breadcrumb / BlogPostLayout0 --></f:comment>
             <section id="pageContent" class="main_content {class_maincontent} {f:if(condition: '{colpos_1_has_content}', then: ' colpos_1_has_content', else: ' colpos_1_has_no_content')}">
-                <f:if condition="{data.tx_t3starter_breadcrumb} = 1">
+                <f:if condition="{page.pageRecord.tx_t3starter_breadcrumb} = 1">
                     <f:then>
                         <f:comment><!-- Breadcrumb --></f:comment>
                         <f:render partial="Breadcrumb.html" arguments="{_all}"/>
