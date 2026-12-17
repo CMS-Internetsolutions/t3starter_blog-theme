@@ -2,7 +2,7 @@
     <f:then>
         <f:asset.css identifier="masonryCSSIdentifier" href="EXT:t3starter_blog_theme/Resources/Public/Css/masonry.css" />
         <f:asset.script identifier="masonryJavascriptIdentifier" src="EXT:t3starter_blog_theme/Resources/Public/JavaScript/masonry/masonry.pkgd.min.js" defer="true" />
-        <f:asset.script identifier="masonryLayoutOnImages" src="EXT:t3starter_blog_theme/Resources/Public/JavaScript/masonry/masonry-layout.js" defer="true" />
+        <f:asset.script identifier="masonryLayoutOnImages" src="EXT:t3starter_blog_theme/Resources/Public/JavaScript/masonry/masonry-layout.min.js" defer="true" />
         <div class="postlist{f:if(condition: type, then: ' postlist--{type}')}">
             <f:if condition="{pagination.paginatedItems}">
                 <f:if condition="{pagination.numberOfPages} > 1">
