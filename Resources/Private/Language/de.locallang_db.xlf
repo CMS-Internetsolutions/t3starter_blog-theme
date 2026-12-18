@@ -15,6 +15,10 @@
 				<source>Show featured image in post</source>
 				<target>Beitragsbild im Beitrag anzeigen</target>
 			</trans-unit>
+			<trans-unit id="staticTemplate.blogTheme" resname="staticTemplate.blogTheme">
+				<source>T3Starter Blog Theme</source>
+				<target>T3Starter-Blog-Theme</target>
+			</trans-unit>
 		</body>
 	</file>
 </xliff>
