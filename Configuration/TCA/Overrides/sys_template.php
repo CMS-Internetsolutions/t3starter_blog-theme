@@ -7,5 +7,5 @@ defined('TYPO3') || die('Access denied.');
 \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addStaticFile(
     't3starter_blog_theme',
     'Configuration/Sets/T3StarterBlogTheme',
-    'T3Starter Blog Theme'
+    'LLL:EXT:t3starter_blog_theme/Resources/Private/Language/locallang_db.xlf:staticTemplate.blogTheme'
 );

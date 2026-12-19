@@ -12,6 +12,9 @@
 			<trans-unit id="pages.featured_image_post_active" resname="pages.featured_image_post_active">
 				<source>Show featured image in post</source>
 			</trans-unit>
+			<trans-unit id="staticTemplate.blogTheme" resname="staticTemplate.blogTheme">
+				<source>T3Starter Blog Theme</source>
+			</trans-unit>
 		</body>
 	</file>
 </xliff>
