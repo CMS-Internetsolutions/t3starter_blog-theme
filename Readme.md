@@ -1,3 +1,3 @@
 imports:
 -
-    resource: 'EXT:t3starter_blog-theme/Configuration/Routes/DemandedPosts.yaml'
+    resource: 'EXT:t3starter/t3starter-blog-theme/Configuration/Routes/DemandedPosts.yaml'

@@ -1,8 +1,8 @@
 <f:if condition="{data.layout} == 0">
     <f:then>
-        <f:asset.css identifier="masonryCSSIdentifier" href="EXT:t3starter_blog-theme/Resources/Public/Css/masonry.css" />
-        <f:asset.script identifier="masonryJavascriptIdentifier" src="EXT:t3starter_blog-theme/Resources/Public/JavaScript/masonry/masonry.pkgd.min.js" defer="true" />
-        <f:asset.script identifier="masonryLayoutOnImages" src="EXT:t3starter_blog-theme/Resources/Public/JavaScript/masonry/masonry-layout.min.js" defer="true" />
+        <f:asset.css identifier="masonryCSSIdentifier" href="EXT:t3starter/t3starter-blog-theme/Resources/Public/Css/masonry.css" />
+        <f:asset.script identifier="masonryJavascriptIdentifier" src="EXT:t3starter/t3starter-blog-theme/Resources/Public/JavaScript/masonry/masonry.pkgd.min.js" defer="true" />
+        <f:asset.script identifier="masonryLayoutOnImages" src="EXT:t3starter/t3starter-blog-theme/Resources/Public/JavaScript/masonry/masonry-layout.min.js" defer="true" />
         <div class="postlist{f:if(condition: type, then: ' postlist--{type}')}">
             <f:if condition="{pagination.paginatedItems}">
                 <f:if condition="{pagination.numberOfPages} > 1">

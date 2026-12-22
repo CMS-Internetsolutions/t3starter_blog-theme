@@ -1,11 +1,11 @@
 #remove Extension T3G Blog CSS
 page.includeCSSLibs.blogFrontend >
 
-page.10.paths.114 = EXT:t3starter_blog-theme/Resources/Private/
+page.10.paths.114 = EXT:t3starter/t3starter-blog-theme/Resources/Private/
 
-plugin.tx_blog.view.templateRootPaths.20 = EXT:t3starter_blog-theme/Resources/Private/Partials/EXT_Blog/Templates/
-plugin.tx_blog.view.partialRootPaths.20 = EXT:t3starter_blog-theme/Resources/Private/Partials/EXT_Blog/Partials/
-plugin.tx_blog.view.layoutRootPaths.20 = EXT:t3starter_blog-theme/Resources/Private/Partials/EXT_Blog/Layouts/
+plugin.tx_blog.view.templateRootPaths.20 = EXT:t3starter/t3starter-blog-theme/Resources/Private/Partials/EXT_Blog/Templates/
+plugin.tx_blog.view.partialRootPaths.20 = EXT:t3starter/t3starter-blog-theme/Resources/Private/Partials/EXT_Blog/Partials/
+plugin.tx_blog.view.layoutRootPaths.20 = EXT:t3starter/t3starter-blog-theme/Resources/Private/Partials/EXT_Blog/Layouts/
 
 page.10.dataProcessing.124354 = TYPO3\CMS\Frontend\DataProcessing\FilesProcessor
 page.10.dataProcessing.124354 {

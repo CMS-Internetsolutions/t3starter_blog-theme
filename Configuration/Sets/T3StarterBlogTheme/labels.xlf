@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
-	<file source-language="en" original="EXT:t3starter_blog-theme/Configuration/Sets/T3StarterBlogTheme/labels.xlf" datatype="plaintext" product-name="t3starter_blog_theme">
+	<file source-language="en" original="EXT:t3starter/t3starter-blog-theme/Configuration/Sets/T3StarterBlogTheme/labels.xlf" datatype="plaintext" product-name="t3starter_blog_theme">
 		<header/>
 		<body>
 			<trans-unit id="label"><source>T3Starter Blog Theme</source></trans-unit>
