@@ -19,7 +19,7 @@ if (ExtensionManagementUtility::isLoaded('blog')) {
         $GLOBALS['TCA']['pages']['columns'],
         [
             'related_posts_active' => [
-                'label' => 'LLL:EXT:t3starter_blog_theme/Resources/Private/Language/locallang_db.xlf:pages.related_posts_active',
+                'label' => 'LLL:EXT:t3starter/t3starter-blog-theme/Resources/Private/Language/locallang_db.xlf:pages.related_posts_active',
                 'config' => [
                     'type' => 'check',
                     'default' => '0',
@@ -29,7 +29,7 @@ if (ExtensionManagementUtility::isLoaded('blog')) {
                 ],
             ],
             'sidebar_active' => [
-                'label' => 'LLL:EXT:t3starter_blog_theme/Resources/Private/Language/locallang_db.xlf:pages.sidebar_active',
+                'label' => 'LLL:EXT:t3starter/t3starter-blog-theme/Resources/Private/Language/locallang_db.xlf:pages.sidebar_active',
                 'config' => [
                     'type' => 'check',
                     'default' => '0',
@@ -39,7 +39,7 @@ if (ExtensionManagementUtility::isLoaded('blog')) {
                 ],
             ],
             'featured_image_post_active' => [
-                'label' => 'LLL:EXT:t3starter_blog_theme/Resources/Private/Language/locallang_db.xlf:pages.featured_image_post_active',
+                'label' => 'LLL:EXT:t3starter/t3starter-blog-theme/Resources/Private/Language/locallang_db.xlf:pages.featured_image_post_active',
                 'config' => [
                     'type' => 'check',
                     'default' => '1',

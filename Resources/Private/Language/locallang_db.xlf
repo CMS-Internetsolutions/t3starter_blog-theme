@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
-	<file source-language="en" datatype="plaintext" original="EXT:t3starter_blog_theme/Resources/Private/Language/locallang_db.xlf" product-name="t3starter_blog_theme">
+	<file source-language="en" datatype="plaintext" original="EXT:t3starter/t3starter-blog-theme/Resources/Private/Language/locallang_db.xlf" product-name="t3starter_blog_theme">
 		<header/>
 		<body>
 			<trans-unit id="pages.related_posts_active" resname="pages.related_posts_active">
